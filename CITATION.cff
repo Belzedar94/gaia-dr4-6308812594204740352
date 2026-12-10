@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Gaia DR4 6308812594204740352 (WISE J150254.71-141250.4): An Isolated G7V-G8V Dwarf at 285 pc Hosting a Variable 691 K Extreme Debris Disk"
+message: "If you use this dataset, scripts, or manuscript, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Jiménez Alba"
+    given-names: "David"
+    affiliation: "Independent Researcher, Spain"
+date-released: "2026-12-10"
+version: "1.0.0"
+license: "MIT"

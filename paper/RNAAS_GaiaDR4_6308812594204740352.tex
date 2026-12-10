@@ -1,0 +1,57 @@
+\documentclass[modern]{aastex631}
+
+\shorttitle{An Isolated G7V--G8V Dwarf with a Variable 690\,K Extreme Debris Disk}
+\shortauthors{Jim\'enez}
+
+\begin{document}
+
+\title{Gaia DR4 6308812594204740352 (WISE J150254.71$-$141250.4): An Unpublished, Isolated G7V--G8V Dwarf at 285\,pc Hosting a Variable 690\,K Extreme Debris Disk}
+
+\author{D. Jim\'enez}
+\affiliation{Independent Researcher, Spain}
+
+\begin{abstract}
+I report an unpublished extreme warm mid-infrared excess ($T_{\rm dust}=691\pm12\,$K, $f_{\rm IR}=3.38\%$, $R_{\rm BB}=0.143\,$AU) around the high-latitude ($b=+37.78^\circ$) G7V--G8V dwarf \object{Gaia DR4 6308812594204740352} (\object{WISE J150254.71$-$141250.4}, \object{UCAC4 379-068655}) at $d=285.37\pm0.72\,$pc ($T_{\rm eff}=5524\,$K DR4 / $5461\,$K DR3, $M_G=5.25$, $P_{\rm rot}=5.28\pm0.71\,$d, kinematically $\ge 31.0\,\mathrm{km\,s^{-1}}$ from all BANYAN-$\Sigma$ moving groups). While Gaia DR4 shows $\mathrm{RUWE}=0.987$ and 28 constant radial velocities ($-17.21\pm0.62\,\mathrm{km\,s^{-1}}$), Gaia DR3 reported $\mathrm{RUWE}=1.367$ and $\mathrm{RV}=-21.15\pm2.03\,\mathrm{km\,s^{-1}}$ (8 transits), leaving a wide companion open to spectroscopic testing. Sub-pixel 2D AllWISE Atlas centroiding confirms $0.20\arcsec$ $W3-W1$ co-alignment, 2025 NASA SPHEREx DR1 (102 channels, $0.75$--$5.05\,\mu$m) resolves the smooth thermal continuum, and 10.5\,yr NEOWISE-R photometry reveals coherent multi-year variability ($\sigma_{W2}=0.046\,$mag, $\Delta W2=0.172\,$mag) that persists after removing semi-annual scan parity ($\sigma_{W2}=0.043\,$mag vs.\ median $0.015\,$mag across 10 same-field controls and $0.008\,$mag stacked across 28 red controls) and is independently reproduced in unWISE image coadds ($\Delta W2=0.111\,$mag vs.\ $0.003\,$mag in 12 red controls), while 572 ZTF optical epochs remain flat ($\sigma_r=0.020\,$mag).
+\end{abstract}
+
+\keywords{Debris disks (363) --- Circumstellar dust (236) --- G dwarf stars (556) --- Infrared excess (788) --- Planetesimals (1259)}
+
+\section{Discovery and Host-Star Characterization}
+
+Extreme debris disks (EDDs) with warm-dust luminosities $f_{\rm IR}=L_{\rm IR}/L_\star \gtrsim 1\%$ at $T_{\rm dust}\sim 500$--$1000\,$K trace hypervelocity collisions during late terrestrial planet formation \citep{Meng2014,Melis2021,Su2022}. Around isolated main-sequence G dwarfs older than $\sim 100\,$Myr---such as \object{BD+20~307} \citep{Song2005} and \object{TYC~8830-410-1} \citep{Melis2021}---fewer than two dozen systems are known.
+
+Conducting a high-latitude ($|b|>25^\circ$, $G<13.0$, $\mathrm{RUWE}<1.15$, \texttt{cc\_flags=0000}, \texttt{ext\_flg=0}) cross-match of Gaia DR4 and AllWISE across $143$--$286\,$pc, I blindly recovered \object{TYC~8830-410-1} ($159.6\,$pc, $W1-W3=+2.16$) and identified an unpublished warm-IR excess on the G7V--G8V dwarf \object{Gaia DR4 6308812594204740352} (\object{WISE J150254.71$-$141250.4}, \object{2MASS J15025470$-$1412504}, \object{UCAC4 379-068655}; $\alpha=225.727999^\circ$, $\delta=-14.214041^\circ$, $\ell=344.66^\circ$, $b=+37.78^\circ$, $W1-W3=+1.946\,$mag). SIMBAD lists only an astrometric UCAC4 entry, AAVSO VSX has zero matches, and seven published IR-excess catalogs \citep[including][]{Cotten2016,Melis2021,Suazo2024} contain zero entries.
+
+Gaia DR4 gives $\varpi=3.5042\pm0.0088\,$mas ($d=285.37\pm0.72\,$pc), $\mu=(+12.088,-2.807)\,\mathrm{mas\,yr^{-1}}$, $\mathrm{RUWE}=0.987$, $\mathrm{AEN}=0.0$, $\mathrm{ipd\_frac\_multi\_peak}=0$, and 28 consistent RVS transits at $-17.21\pm0.62\,\mathrm{km\,s^{-1}}$ ($\mathrm{rv\_renormalised\_gof}=-0.075$). However, Gaia DR3 previously listed $\varpi=3.4911\pm0.0463\,$mas, $\mathrm{RUWE}=1.367$, and $\mathrm{RV}=-21.15\pm2.03\,\mathrm{km\,s^{-1}}$ across 8 transits (a $1.9\sigma$ RV offset); although DR4 shows no short-term binarity, multi-epoch spectroscopy is needed to exclude a long-period companion. Photospheric parameters ($G=12.530$, $M_G=5.253$, $G_{\rm BP}-G_{\rm RP}=1.082$, $T_{\rm eff}=5524\,$K DR4 / $5461\,$K DR3, $\log g=4.48$, $M_\star=1.03\,M_\odot$, $R_\star=0.96\,R_\odot$, $L_\star=0.774\,L_\odot$) place it on the main sequence as a late-G (G7V--G8V) dwarf. \texttt{gaiadr4.vari\_rotation\_modulation} measures $P_{\rm rot}=5.28\pm0.71\,$d ($\mathrm{FAP}=7.25\times10^{-5}$, amplitude $6.7\,$mmag; flagged \texttt{SOLARLIKE}), consistent with a post-ZAMS gyrochronological age of $\sim 150$--$300\,$Myr \citep{Barnes2007}; it shows absorption H$\alpha$ ($\mathrm{EW}=+0.047\,$nm) and zero eROSITA eRASS1, GALEX UV, or NVSS radio detections, while its 6D Galactic velocity $(U,V,W)=(-2.62,+11.75,-20.82)\,\mathrm{km\,s^{-1}}$ lies $\ge 31.0\,\mathrm{km\,s^{-1}}$ and $\ge 156\,$pc from all 27 BANYAN-$\Sigma$ moving groups \citep{Gagne2018} and Sco--Cen.
+
+\section{Astrometric Co-Alignment, Co-Motion, and 2025 SPHEREx DR1 SED}
+
+Legacy Surveys DR10 imaging and its Tractor PSF-subtracted residual show an isolated point source with zero background galaxies inside $12\arcsec$ (Figure~\ref{fig:f1}a). AllWISE detects an unblended point source in all bands ($W1=10.307$, $W2=9.878$, $W3=8.361$, $W4=7.440$; \texttt{ph\_qual=AAAB}, \texttt{cc\_flags=0000}, \texttt{ext\_flg=0}, $W3$ $\chi^2_\nu=1.215$, $W4$ $\chi^2_\nu=0.794$). Direct 2D Gaussian centroiding on the IRSA AllWISE Atlas tiles (\texttt{2250m137\_ac51}) relative to the back-propagated Gaia DR4 position gives offsets of $0.07\arcsec$ ($W1$), $0.03\arcsec$ ($W2$), $0.23\arcsec$ ($W3$), and $0.65\arcsec$ ($W4$), yielding a $W3-W1$ shift of only $0.20\arcsec$ on the $6.5\arcsec$ beam. Tracking 164 clean NEOWISE-R frames across 21 visits recovers $\mu_{\rm IR}=(+11.9,-3.8)\,\mathrm{mas\,yr^{-1}}$, matching Gaia DR4 (Figure~\ref{fig:f1}d; note that CatWISE2020 gives a discrepant $(-10.4,-16.0)\pm4.2\,\mathrm{mas\,yr^{-1}}$, likely reflecting bright-star catalog bias at $W1\approx10.3$, warranting high-resolution MIR confirmation).
+
+Anchoring a $5524\,$K photosphere to 2MASS $J=11.157$ and $H=10.818$ reveals dust onset already at $K_s=10.603$ ($+0.15\,$mag) and excesses of $+7.43\pm0.70\,$mJy ($10.6\sigma$) at $W1$, $+10.48\pm0.47\,$mJy ($22.3\sigma$) at $W2$, $+12.68\pm0.29\,$mJy ($43.0\sigma$) at $W3$, and $+8.39\pm1.04\,$mJy ($8.1\sigma$) at $W4$. A single blackbody fits $W1$--$W4$ with $T_{\rm dust}=691\pm12\,$K, $f_{\rm IR}=3.38\%$, $R_{\rm BB}=0.143\,$AU, and $M_{\rm dust,min}=8.5\times10^{20}\,$g ($1.16\times10^{-5}\,M_{\rm Moon}$), with a modest $22\,\mu$m residual ($\chi^2=17.1$, 2~dof; Figure~\ref{fig:f1}b). The 2025 NASA SPHEREx DR1 spectrum (\texttt{Npix11206}, 102 channels, calibrated against 21 same-cube G/K peers) confirms a smooth thermal continuum rising from $F/F_{\rm phot}=1.00$ ($J/H$) to $1.17$ ($K_s$), $1.63$ ($3.4\,\mu$m), $2.42$ ($4.6\,\mu$m), and $2.55$ ($4.95\,\mu$m; synthetic 2025.6 $W1=10.243\pm0.018$, $W2=9.800\pm0.015$).
+
+\section{Multi-Year Mid-IR Variability, Multi-Control Checks, and Follow-Up}
+
+Across 22 clean NEOWISE-R visits (2014.1--2024.6; Figure~\ref{fig:f1}c), the target exhibits coherent multi-year modulation ($\sigma_{W1}=0.0257\,$mag, $\Delta W1=0.097\,$mag; $\sigma_{W2}=0.0463\,$mag, $\Delta W2=0.172\,$mag) with maxima near 2015.1, 2020.5, and 2025.6 and troughs near 2017.5 and 2022.5. To guard against both color-dependent zero-point drifts and scan-direction alternation, I validated the light curve against three independent control sets: (1) 10 same-field photospheric controls within $0.8^\circ$ show median $\sigma_{W2}=0.0154\,$mag (IQR $0.0140$--$0.0186\,$mag) and median semi-annual scan parity $H2-H1=+0.0145\,$mag; although D2 shows a larger raw parity offset ($+0.0455\,$mag, driven partly by the phasing of its 2017.5 and 2022.5 troughs), removing $H2-H1$ parity entirely still leaves $\sigma_{W2}=0.0426\,$mag ($\Delta W2=0.147\,$mag, $2.8\times$ the field control median); (2) stacking 28 all-sky red point-source controls ($W1-W2\in[0.30,0.80]$) yields a flat curve ($\sigma_{W2}=0.0078\,$mag, leaving D2 residual $\sigma_{W2}=0.0366\,$mag, $0/28$ controls with $r>0.5$); and (3) an independent $N_{\rm exp}$-weighted unWISE image-coadd reduction (\texttt{allwise}, \texttt{neo1}--\texttt{neo7}, \texttt{neo11}) independently recovers the 2017 trough ($+0.111\,$mag) and 2020 recovery ($-0.094\,$mag; $\sigma_{W2}=0.035\,$mag vs.\ $0.003\,$mag across 12 red controls). Meanwhile, 572 ZTF DR23 epochs (2018--2025) stay flat ($\sigma_r=0.020\,$mag, $\Delta r=-0.006\,$mag), pointing to dust-belt optical-depth evolution at $\sim 0.14\,$AU. High-resolution optical spectroscopy (\ion{Li}{1}~6708\,\AA{}, RV follow-up for DR3--DR4 consistency) and JWST/MIRI $5$--$28\,\mu$m spectroscopy are warranted.
+
+\acknowledgments
+This note relies on public archival data from Gaia, 2MASS, AllWISE/NEOWISE-R, CatWISE2020, unWISE, Legacy Surveys DR10, ZTF, and NASA SPHEREx. Per AAS Journals AI policy, I disclose that large language models (Google Antigravity / Gemini and Claude) assisted with archival query scripts, statistical validation, and manuscript preparation; I independently verified all measurements and interpretations.
+
+\begin{figure*}[ht!]
+\centering
+\includegraphics[width=\textwidth]{Figure1_GaiaDR4_6308812594204740352.png}
+\caption{(a) Sky cutouts of Gaia DR4 6308812594204740352 in Legacy Surveys DR10, Tractor residual, unWISE $3.4+4.6\,\mu$m, and AllWISE Atlas $W3$ ($6.5\arcsec$ beam; $W3-W1=0.20\arcsec$). (b) $0.5$--$25\,\mu$m SED combining Gaia DR4, 2MASS, AllWISE, and 21-peer calibrated 2025 SPHEREx DR1 (teal) fitted by a $5524\,$K G7V--G8V photosphere plus a $691\pm12\,$K ($f_{\rm IR}=3.38\%$) warm blackbody. (c) 15.1\,yr AllWISE/NEOWISE-R/SPHEREx mid-IR modulation (independently validated vs.\ 10 field controls, 28 red controls, parity removal, and unWISE coadds) vs.\ 572 stable ZTF epochs. (d) 10.5\,yr NEOWISE-R astrometric displacement tracking Gaia DR4 proper motion. \label{fig:f1}}
+\end{figure*}
+
+\begin{thebibliography}{}
+\bibitem[Barnes(2007)]{Barnes2007} Barnes, S.~A.\ 2007, \apj, 669, 1167
+\bibitem[Cotten \& Song(2016)]{Cotten2016} Cotten, T.~H., \& Song, I.\ 2016, \apjs, 225, 15
+\bibitem[Gagn\'e et al.(2018)]{Gagne2018} Gagn\'e, J., Mamajek, E.~E., Malo, L., et al.\ 2018, \apj, 856, 23
+\bibitem[Melis et al.(2021)]{Melis2021} Melis, C., Olofsson, J., Song, I., et al.\ 2021, \apj, 923, 90
+\bibitem[Meng et al.(2014)]{Meng2014} Meng, H.~Y.~A., Su, K.~Y.~L., Rieke, G.~H., et al.\ 2014, Science, 345, 1032
+\bibitem[Song et al.(2005)]{Song2005} Song, I., Zuckerman, B., Weinberger, A.~J., \& Becklin, E.~E.\ 2005, \nat, 436, 363
+\bibitem[Su et al.(2022)]{Su2022} Su, K.~Y.~L., Kennedy, G.~M., Schlawin, E., Jackson, A.~P., \& Rieke, G.~H.\ 2022, \apj, 927, 135
+\bibitem[Suazo et al.(2024)]{Suazo2024} Suazo, M., Zackrisson, E., Maurya, S., et al.\ 2024, \mnras, 531, 695
+\end{thebibliography}
+
+\end{document}

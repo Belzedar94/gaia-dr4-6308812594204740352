@@ -1,0 +1,23 @@
+{
+  "title": "Gaia DR4 6308812594204740352 (WISE J150254.71-141250.4): Isolated 285 pc G7V-G8V Dwarf Hosting a Variable 691 K Extreme Debris Disk \u2014 Data, Adversarial Refereeing Bundle, and RNAAS Draft",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-10",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Jim\u00e9nez Alba, David",
+      "affiliation": "Independent Researcher, Spain"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "SPHEREx",
+    "debris disks",
+    "G dwarf",
+    "infrared excess",
+    "NEOWISE",
+    "archival astronomy"
+  ]
+}
